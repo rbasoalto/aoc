@@ -1,0 +1,1 @@
+Put each puzzle in `src/bin/xx.rs` then `cargo run --bin xx`

@@ -6,3 +6,6 @@
 **/a.out
 **/a.out.dSYM
 .zed
+
+# Rust/Cargo
+**/target
